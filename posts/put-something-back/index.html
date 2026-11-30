@@ -236,7 +236,37 @@
 </head>
 <body>
 
-<div id="app"></div>
+<div id="app"><header class="top"><a class="logo" href="/">source spread</a></header>
+    <main class="article">
+      <div class="head no-lede"><div>
+        <h1 lang="ko">스티브 잡스가 자신에게 보낸 이메일</h1>
+        <dl class="facts">
+          <dt>Date</dt><dd lang="ko">2010-09-02</dd>
+          <dt>Category</dt><dd>Tech</dd>
+          <dt>From</dt><dd>The Steve Jobs Archive</dd>
+          <dt>Source</dt><dd><a class="src" href="https://putsomethingback.stevejobsarchive.com/" target="_blank" rel="noopener">Put Something Back ↗</a></dd>
+        </dl>
+      </div></div>
+      <div class="article-content" lang="ko"><div class="article-row"><p><strong>보낸 사람:</strong> 스티브 잡스 (sjobs@apple.com)</p>
+<p><strong>받는 사람:</strong> 스티브 잡스 (sjobs@apple.com)</p>
+<p><strong>날짜:</strong> 2010년 9월 2일 목요일 오후 11:08</p>
+<p>내가 먹는 음식 중 직접 기른 것은 거의 없다.</p>
+<p>그 얼마 안 되는 기른 것조차도 내가 종자를 개량하거나 완성한 것이 아니다.</p>
+<p>내가 입는 옷 중에 직접 만든 것은 단 한 벌도 없다.</p>
+<p>나는 내가 창제하거나 다듬지 않은 언어로 말한다.</p>
+<p>내가 사용하는 수학 또한 내가 발견한 것이 아니다.</p>
+<p>나는 내가 구상하거나 입법하지 않았고,</p>
+<p>직접 집행하거나 판결하지도 않는 자유와 법률의 보호를 받고 있다.</p>
+<p>나는 내가 직접 만들지 않은 음악에 감동을 받는다.</p>
+<p>치료가 필요했을 때,</p>
+<p>나 스스로를 살리기 위해 내가 할 수 있는 일은 아무것도 없었다.</p>
+<p>나는 트랜지스터, 마이크로프로세서, 객체 지향 프로그래밍을 발명하지 않았으며,</p>
+<p>내가 다루고 있는 대부분의 기술 역시 마찬가지다.</p>
+<p>나는 살아있는 이들과 이미 세상을 떠난 이들을 포함한 우리 인류를 사랑하고 경외하며,</p>
+<p>내 삶과 안녕은 전적으로 그들에게 빚지고 있다.</p>
+<p><em>iPad에서 보냄</em></p>
+<p>원문 출처: The Steve Jobs Archive — <a href="https://putsomethingback.stevejobsarchive.com/">Put Something Back</a></p></div></div>
+    </main></div>
 <footer class="foot">from source we spread</footer>
 
 <script type="module">
@@ -309,7 +339,7 @@ function listView() {
   const matchingPosts = visiblePosts();
   const rows = matchingPosts.slice(0, shownPostCount).map(p => `
     <tr tabindex="0" data-slug="${escapeHtml(p.slug)}">
-      <td class="title" lang="${escapeHtml(p.lang || 'ko')}"><span class="t">${escapeHtml(p.title)}</span><span class="mobile-date">${escapeHtml(displayDate(p.date))}</span></td>
+      <td class="title" lang="${escapeHtml(p.lang || 'ko')}"><a class="t" href="/posts/${encodeURIComponent(p.slug)}">${escapeHtml(p.title)}</a><span class="mobile-date">${escapeHtml(displayDate(p.date))}</span></td>
       <td class="from">${escapeHtml(p.from)}</td>
       <td class="src"><a href="${escapeHtml(sourceHref(p.url))}" target="_blank" rel="noopener">${escapeHtml(p.source)}</a></td>
       <td class="date" lang="${escapeHtml(p.lang || 'ko')}">${escapeHtml(displayDate(p.date))}</td>
