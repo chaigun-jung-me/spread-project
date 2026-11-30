@@ -367,9 +367,9 @@ const rssItems = posts.map(post => {
 const rss = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-  <title>source spread</title>
+  <title>테크부터 컬처까지, 해적 번역단 Source Spread 소스 스프레드</title>
   <link>${siteUrl}/</link>
-  <description>해외 패션, 테크, 디자인, 문화 콘텐츠를 번역하고 큐레이션합니다.</description>
+  <description>소스 스프레드는 생각할 거리가 있는 영문 아티클을 번역합니다. 테크부터 문화까지, 적당히 젊은이들을 위한 좋은 글들을 모읍니다. 읽을 수 있는 것은 오직 우리가 고른 글뿐입니다.</description>
   <language>ko-kr</language>
   <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>
   <atom:link href="${siteUrl}/rss.xml" rel="self" type="application/rss+xml" />
@@ -392,10 +392,10 @@ for (const post of posts) {
   const title = `${post.title} — source spread`;
   const description = summary(post);
   let html = template
-    .replace('<title>source spread</title>', `<title>${plain(title)}</title>`)
-    .replace('content="해외 패션, 테크, 디자인, 문화 콘텐츠를 번역하고 큐레이션합니다."', `content="${plain(description)}"`)
+    .replace('<title>테크부터 컬처까지, 해적 번역단 Source Spread 소스 스프레드</title>', `<title>${plain(title)}</title>`)
+    .replace('content="소스 스프레드는 생각할 거리가 있는 영문 아티클을 번역합니다. 테크부터 문화까지, 적당히 젊은이들을 위한 좋은 글들을 모읍니다. 읽을 수 있는 것은 오직 우리가 고른 글뿐입니다."', `content="${plain(description)}"`)
     .replace('property="og:type" content="website"', 'property="og:type" content="article"')
-    .replace('property="og:title" content="source spread"', `property="og:title" content="${plain(title)}"`)
+    .replace('property="og:title" content="테크부터 컬처까지, 해적 번역단 Source Spread 소스 스프레드"', `property="og:title" content="${plain(title)}"`)
     .replace(/property="og:description" content="[^"]*"/, `property="og:description" content="${plain(description)}"`)
     .replace('href="https://source-spread.kr/">', `href="${canonical}">`);
   // Keep the article readable to crawlers that do not execute the client-side app.
