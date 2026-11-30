@@ -289,6 +289,96 @@ ${sitemapUrls.map(url => `  <url><loc>${xmlEscape(url)}</loc></url>`).join('\n')
 `;
 await writeFile(path.join(root, 'sitemap.xml'), sitemap);
 
+// Publish a full-content RSS 2.0 feed for reader apps and syndication partners.
+const siteUrl = 'https://source-spread.kr';
+const safeUrl = value => {
+  try {
+    const url = new URL(value, siteUrl);
+    return ['http:', 'https:'].includes(url.protocol) ? url.href : '';
+  } catch {
+    return '';
+  }
+};
+function rssInline(block) {
+  const runs = Array.isArray(block.rich_text) && block.rich_text.length
+    ? block.rich_text
+    : [{ text: block.text || '', annotations: {} }];
+  return runs.map(run => {
+    let html = plain(run.text || '');
+    const annotations = run.annotations || {};
+    if (annotations.code) html = `<code>${html}</code>`;
+    if (annotations.bold) html = `<strong>${html}</strong>`;
+    if (annotations.italic) html = `<em>${html}</em>`;
+    if (annotations.underline) html = `<u>${html}</u>`;
+    if (annotations.strikethrough) html = `<del>${html}</del>`;
+    const href = safeUrl(run.href);
+    if (href) html = `<a href="${plain(href)}">${html}</a>`;
+    return html;
+  }).join('');
+}
+function rssBody(post) {
+  const output = [];
+  for (let index = 0; index < post.body.length; index += 1) {
+    const block = post.body[index];
+    const content = rssInline(block);
+    if (block.type === 'bulleted_list_item' || block.type === 'numbered_list_item') {
+      const ordered = block.type === 'numbered_list_item';
+      const items = [];
+      while (index < post.body.length && post.body[index].type === block.type) {
+        items.push(`<li>${rssInline(post.body[index])}</li>`);
+        index += 1;
+      }
+      index -= 1;
+      output.push(`<${ordered ? 'ol' : 'ul'}>${items.join('')}</${ordered ? 'ol' : 'ul'}>`);
+    } else if (block.type === 'paragraph' && content) output.push(`<p>${content}</p>`);
+    else if (block.type === 'heading_1' && content) output.push(`<h2>${content}</h2>`);
+    else if (block.type === 'heading_2' && content) output.push(`<h3>${content}</h3>`);
+    else if (block.type === 'heading_3' && content) output.push(`<h4>${content}</h4>`);
+    else if (block.type === 'quote' && content) output.push(`<blockquote>${content}</blockquote>`);
+    else if (block.type === 'code' && content) output.push(`<pre><code>${content}</code></pre>`);
+    else if (block.type === 'callout' && content) output.push(`<blockquote>${block.icon ? `${plain(block.icon)} ` : ''}${content}</blockquote>`);
+    else if (block.type === 'to_do' && content) output.push(`<p>${block.checked ? '☑' : '☐'} ${content}</p>`);
+    else if (block.type === 'image' && block.url) {
+      const imageUrl = safeUrl(block.url);
+      if (imageUrl) output.push(`<figure><img src="${plain(imageUrl)}" alt="${plain(block.caption || '')}">${block.caption ? `<figcaption>${plain(block.caption)}</figcaption>` : ''}</figure>`);
+    } else if (block.type === 'bookmark' || block.type === 'video' || block.type === 'embed') {
+      const href = safeUrl(block.url);
+      if (href) output.push(`<p><a href="${plain(href)}">${plain(block.caption || block.text || href)}</a></p>`);
+    } else if (block.type === 'equation' && content) output.push(`<p>${content}</p>`);
+  }
+  const sourceUrl = safeUrl(post.url);
+  if (sourceUrl) output.push(`<p>원문 출처: ${plain(post.from)} — <a href="${plain(sourceUrl)}">${plain(post.source)}</a></p>`);
+  return output.join('\n');
+}
+const rssItems = posts.map(post => {
+  const url = `${siteUrl}/posts/${encodeURIComponent(post.slug)}`;
+  const publishedAt = new Date(`${post.date}T00:00:00+09:00`).toUTCString();
+  return `  <item>
+    <title>${xmlEscape(post.title)}</title>
+    <link>${xmlEscape(url)}</link>
+    <guid isPermaLink="true">${xmlEscape(url)}</guid>
+    <pubDate>${publishedAt}</pubDate>
+    <category>${xmlEscape(post.category)}</category>
+    <description>${xmlEscape(summary(post))}</description>
+    <content:encoded>${xmlEscape(rssBody(post))}</content:encoded>
+  </item>`;
+});
+const rss = `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>source spread</title>
+  <link>${siteUrl}/</link>
+  <description>해외 패션, 테크, 디자인, 문화 콘텐츠를 번역하고 큐레이션합니다.</description>
+  <language>ko-kr</language>
+  <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>
+  <atom:link href="${siteUrl}/rss.xml" rel="self" type="application/rss+xml" />
+${rssItems.join('\n')}
+</channel>
+</rss>
+`;
+await writeFile(path.join(root, 'rss.xml'), rss);
+
+
 
 // Each detail URL has its own HTML shell so link previews receive metadata without running JS.
 const template = await readFile(path.join(root, 'index.html'), 'utf8');
