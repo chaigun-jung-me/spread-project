@@ -292,6 +292,7 @@ await writeFile(path.join(root, 'sitemap.xml'), sitemap);
 // Publish a full-content RSS 2.0 feed for reader apps and syndication partners.
 const siteUrl = 'https://source-spread.kr';
 const safeUrl = value => {
+  if (typeof value !== 'string' || !value.trim()) return '';
   try {
     const url = new URL(value, siteUrl);
     return ['http:', 'https:'].includes(url.protocol) ? url.href : '';
