@@ -352,7 +352,7 @@ function rssBody(post) {
 }
 const rssItems = posts.map(post => {
   const url = `${siteUrl}/posts/${encodeURIComponent(post.slug)}`;
-  const publishedAt = new Date(`${post.date}T00:00:00+09:00`).toUTCString();
+  const publishedAt = new Date(`${post.sortDate || post.date}T00:00:00+09:00`).toUTCString();
   return `  <item>
     <title>${xmlEscape(post.title)}</title>
     <link>${xmlEscape(url)}</link>
