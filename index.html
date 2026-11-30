@@ -309,7 +309,7 @@ function listView() {
   const matchingPosts = visiblePosts();
   const rows = matchingPosts.slice(0, shownPostCount).map(p => `
     <tr tabindex="0" data-slug="${escapeHtml(p.slug)}">
-      <td class="title" lang="${escapeHtml(p.lang || 'ko')}"><span class="t">${escapeHtml(p.title)}</span><span class="mobile-date">${escapeHtml(displayDate(p.date))}</span></td>
+      <td class="title" lang="${escapeHtml(p.lang || 'ko')}"><a class="t" href="/posts/${encodeURIComponent(p.slug)}">${escapeHtml(p.title)}</a><span class="mobile-date">${escapeHtml(displayDate(p.date))}</span></td>
       <td class="from">${escapeHtml(p.from)}</td>
       <td class="src"><a href="${escapeHtml(sourceHref(p.url))}" target="_blank" rel="noopener">${escapeHtml(p.source)}</a></td>
       <td class="date" lang="${escapeHtml(p.lang || 'ko')}">${escapeHtml(displayDate(p.date))}</td>
