@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-  <title>source spread</title>
+  <title>테크부터 컬처까지, 해적 번역단 Source Spread 소스 스프레드</title>
   <link>https://source-spread.kr/</link>
-  <description>해외 패션, 테크, 디자인, 문화 콘텐츠를 번역하고 큐레이션합니다.</description>
+  <description>생각할 거리가 있는 영문 아티클을 번역합니다. 테크부터 문화까지, 적당히 젊은 이들을 위한 좋은 글들을 모읍니다. 볼거리는 오직 우리가 고른 읽을거리뿐입니다</description>
   <language>ko-kr</language>
-  <lastBuildDate>Mon, 30 Nov 2026 05:34:56 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 08:21:43 GMT</lastBuildDate>
   <atom:link href="https://source-spread.kr/rss.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>AI 음악은 금지됩니다</title>
