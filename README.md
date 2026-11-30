@@ -54,7 +54,7 @@ Notion groups frequent page edits and typically delivers the event within about 
 
 ## Site icons and titles
 
-`robots.txt` allows public crawling and points to `/sitemap.xml`. The Notion sync regenerates the sitemap from the homepage and currently published article URLs, so unpublished or removed articles are excluded.
+`robots.txt` allows public crawling and points to `/sitemap.xml`. The Notion sync regenerates the sitemap from the homepage and currently published article URLs, so unpublished or removed articles are excluded. The same sync also publishes `/rss.xml`, a full-content RSS 2.0 feed containing currently published articles. RSS readers can discover it through the feed link in the page head; share `https://source-spread.kr/rss.xml` with syndication partners.
 
 Long article titles stay on one line in the homepage list; hovering or keyboard-focusing a row rolls only a title that overflows. The home-screen icon uses `apple-touch-icon.png` for iPhone and the manifest icons for supported installable browsers.
 
