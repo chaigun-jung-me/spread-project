@@ -398,6 +398,22 @@ for (const post of posts) {
     .replace('property="og:title" content="source spread"', `property="og:title" content="${plain(title)}"`)
     .replace(/property="og:description" content="[^"]*"/, `property="og:description" content="${plain(description)}"`)
     .replace('href="https://source-spread.kr/">', `href="${canonical}">`);
+  // Keep the article readable to crawlers that do not execute the client-side app.
+  const lang = plain(post.lang || 'ko');
+  const staticArticle = `<header class="top"><a class="logo" href="/">source spread</a></header>
+    <main class="article">
+      <div class="head no-lede"><div>
+        <h1 lang="${lang}">${plain(post.title)}</h1>
+        <dl class="facts">
+          <dt>Date</dt><dd lang="${lang}">${plain(post.date)}</dd>
+          <dt>Category</dt><dd>${plain(post.category)}</dd>
+          <dt>From</dt><dd>${plain(post.from)}</dd>
+          <dt>Source</dt><dd><a class="src" href="${plain(post.url)}" target="_blank" rel="noopener">${plain(post.source)} ↗</a></dd>
+        </dl>
+      </div></div>
+      <div class="article-content" lang="${lang}"><div class="article-row">${rssBody(post)}</div></div>
+    </main>`;
+  html = html.replace('<div id="app"></div>', `<div id="app">${staticArticle}</div>`);
   const directory = path.join(generatedPosts, post.slug);
   await mkdir(directory, { recursive: true });
   await writeFile(path.join(directory, 'index.html'), html);
