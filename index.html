@@ -500,9 +500,9 @@ function render(keepScroll) {
 }
 function updateMeta(post) {
   const category = categoryFromPath();
-  const title = post ? `${post.title} — source spread` : category ? `${category} — source spread` : 'source spread';
+  const title = post ? `${post.title} — source spread` : category ? `${category} — source spread` : '테크부터 컬처까지, 해적 번역단 Source Spread 소스 스프레드';
   const excerpt = post?.body?.find(block => block.text)?.text;
-  const description = post ? (post.description || excerpt || `${post.from}에서 소개한 ${post.category} 콘텐츠를 번역하고 큐레이션합니다.`).replace(/\s+/g, ' ').slice(0, 320) : category ? `${category} 카테고리의 해외 콘텐츠를 번역하고 큐레이션합니다.` : '해외 패션, 테크, 디자인, 문화 콘텐츠를 번역하고 큐레이션합니다.';
+  const description = post ? (post.description || excerpt || `${post.from}에서 소개한 ${post.category} 콘텐츠를 번역하고 큐레이션합니다.`).replace(/\s+/g, ' ').slice(0, 320) : category ? `${category} 카테고리의 해외 콘텐츠를 번역하고 큐레이션합니다.` : '생각할 거리가 있는 영문 아티클을 번역합니다. 테크부터 문화까지, 적당히 젊은 이들을 위한 좋은 글들을 모읍니다. 볼거리는 오직 우리가 고른 읽을거리뿐입니다';
   document.title = title;
   document.querySelector('meta[name="description"]').content = description;
   document.querySelector('meta[property="og:title"]').content = title;
