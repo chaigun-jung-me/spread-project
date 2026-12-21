@@ -1,5 +1,597 @@
 [
   {
+    "notionId": "43d1e4c7-f4a9-80de-994c-cb746b2226aa",
+    "slug": "spotify-is-deleting-ai-music-except-the-kind-it-can-sell",
+    "title": "스포티파이는 AI 음악을 삭제한다. 자신들이 판매할 수 있는 음악은 예외다.",
+    "category": "Culture",
+    "date": "2026-11-19",
+    "sortDate": "2026-12-21",
+    "from": "WIRED",
+    "source": "Spotify Is Deleting AI Music, Except the Kind It Can Sell",
+    "url": "https://www.wired.me/story/spotify-is-deleting-ai-music-except-the-kind-it-can-sell",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "스트리밍 플랫폼들은 AI로부터 인간의 창작 활동을 보호하겠다고 약속하고 있다. 하지만 일부 플랫폼이 자체적인 AI 음악 제작 도구 개발에 나서면서 업계의 입장은 점점 복잡해지고 있다.",
+        "rich_text": [
+          {
+            "text": "스트리밍 플랫폼들은 AI로부터 인간의 창작 활동을 보호하겠다고 약속하고 있다. 하지만 일부 플랫폼이 자체적인 AI 음악 제작 도구 개발에 나서면서 업계의 입장은 점점 복잡해지고 있다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "지난 10월, 스포티파이는 인간 창작자의 예술성을 보호하기 위한 정책을 발표한 지 1년을 맞아 그간의 성과를 공개했다. 보고서에 따르면 스포티파이는 추천 시스템에서 5,000만 곡이 넘는 이른바 'AI 슬롭(AI slop)'을 삭제했다.",
+        "rich_text": [
+          {
+            "text": "지난 10월, 스포티파이는 인간 창작자의 예술성을 보호하기 위한 정책을 발표한 지 1년을 맞아 그간의 성과를 공개했다. 보고서에 따르면 스포티파이는 추천 시스템에서 5,000만 곡이 넘는 이른바 'AI 슬롭(AI slop)'을 삭제했다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "하지만 같은 달이 끝나기도 전에 상황은 달라졌다. 파이낸셜타임스는 스포티파이가 2027년 1분기 출시를 목표로 자체 AI 리믹스 서비스를 준비하고 있다고 보도했다.",
+        "rich_text": [
+          {
+            "text": "하지만 같은 달이 끝나기도 전에 상황은 달라졌다. 파이낸셜타임스는 스포티파이가 2027년 1분기 출시를 목표로 자체 AI 리믹스 서비스를 준비하고 있다고 보도했다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "지난 5월 투자자들에게 처음 공개된 스포티파이의 리믹스 및 커버 제작 도구는 유니버설 뮤직 그룹(UMG)과의 라이선스 계약을 바탕으로 개발되고 있다. 유료 구독자는 기존 곡을 AI로 재해석하거나 커버 버전을 만들 수 있으며, 여기서 발생하는 수익은 참여 권리자들과 공유하는 구조다.",
+        "rich_text": [
+          {
+            "text": "지난 5월 투자자들에게 처음 공개된 스포티파이의 리믹스 및 커버 제작 도구는 유니버설 뮤직 그룹(UMG)과의 라이선스 계약을 바탕으로 개발되고 있다. 유료 구독자는 기존 곡을 AI로 재해석하거나 커버 버전을 만들 수 있으며, 여기서 발생하는 수익은 참여 권리자들과 공유하는 구조다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "WIRED Middle East가 해당 보도에 관해 문의했을 때 스포티파이는 별도로 공개할 내용이 없다고 밝혔다.",
+        "rich_text": [
+          {
+            "text": "WIRED Middle East가 해당 보도에 관해 문의했을 때 스포티파이는 별도로 공개할 내용이 없다고 밝혔다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "AI로 만들어진 음악을 플랫폼에서 걷어내는 한편, AI 생성 음악을 새로운 사업 기회로 전환하는 방법도 모색하고 있는 셈이다. 이런 움직임은 스포티파이만의 이야기가 아니다.",
+        "rich_text": [
+          {
+            "text": "AI로 만들어진 음악을 플랫폼에서 걷어내는 한편, AI 생성 음악을 새로운 사업 기회로 전환하는 방법도 모색하고 있는 셈이다. 이런 움직임은 스포티파이만의 이야기가 아니다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "11월 5일, 사운드클라우드는 AI 도구를 음원 업로드 과정에 직접 통합한다고 발표했다. ElevenLabs의 생성형 음악 플랫폼인 ElevenMusic에서 제작한 곡을 이제 사운드클라우드에 바로 공개할 수 있다.",
+        "rich_text": [
+          {
+            "text": "11월 5일, 사운드클라우드는 AI 도구를 음원 업로드 과정에 직접 통합한다고 발표했다. ElevenLabs의 생성형 음악 플랫폼인 ElevenMusic에서 제작한 곡을 이제 사운드클라우드에 바로 공개할 수 있다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "앞서 10월에는 AI 기반 음악 제작 플랫폼 Moises와의 파트너십도 발표했다. 이를 통해 아티스트의 창작 과정과 음원 유통 과정을 새로운 방식으로 연결하겠다는 구상이다.",
+        "rich_text": [
+          {
+            "text": "앞서 10월에는 AI 기반 음악 제작 플랫폼 Moises와의 파트너십도 발표했다. 이를 통해 아티스트의 창작 과정과 음원 유통 과정을 새로운 방식으로 연결하겠다는 구상이다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "이번 통합으로 아티스트는 기존 사운드클라우드 음원을 Moises로 가져와 연습하고, 제작하고, 리믹스하거나 협업할 수 있다. AI 기반 도구와 에이전트형 제작 어시스턴트인 Moi를 활용해 작업한 뒤 완성된 음악을 다시 사운드클라우드에 직접 공개하는 것도 가능하다.",
+        "rich_text": [
+          {
+            "text": "이번 통합으로 아티스트는 기존 사운드클라우드 음원을 Moises로 가져와 연습하고, 제작하고, 리믹스하거나 협업할 수 있다. AI 기반 도구와 에이전트형 제작 어시스턴트인 Moi를 활용해 작업한 뒤 완성된 음악을 다시 사운드클라우드에 직접 공개하는 것도 가능하다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "사운드클라우드의 최고성장마케팅책임자(CGM0) Devi Mahadevia는 WIRED Middle East와의 인터뷰에서 다음과 같이 말했다.",
+        "rich_text": [
+          {
+            "text": "사운드클라우드의 최고성장마케팅책임자(CGM0) Devi Mahadevia는 WIRED Middle East와의 인터뷰에서 다음과 같이 말했다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "\"이번 파트너십은 AI에 대한 우리의 더 큰 방향성을 보여줍니다. 기술은 인간의 창의성을 대체하는 것이 아니라 확장해야 합니다. 아티스트가 창작 과정의 주도권을 유지하면서도 강력하고 책임감 있게 개발된 도구를 직접 활용할 수 있는 기회가 있다고 생각합니다.\"",
+        "rich_text": [
+          {
+            "text": "\"이번 파트너십은 AI에 대한 우리의 더 큰 방향성을 보여줍니다. 기술은 인간의 창의성을 대체하는 것이 아니라 확장해야 합니다. 아티스트가 창작 과정의 주도권을 유지하면서도 강력하고 책임감 있게 개발된 도구를 직접 활용할 수 있는 기회가 있다고 생각합니다.\"",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "생성형 음악을 외면하기는 갈수록 어려워지고 있다. 온라인에서는 특정 곡이 실제 인간의 창작물인지에 관한 논쟁이 끊이지 않고, AI로 제작된 인기곡이 논란 속에 대중적인 음악 시장으로 진입하는 사례도 나타나고 있다.",
+        "rich_text": [
+          {
+            "text": "생성형 음악을 외면하기는 갈수록 어려워지고 있다. 온라인에서는 특정 곡이 실제 인간의 창작물인지에 관한 논쟁이 끊이지 않고, AI로 제작된 인기곡이 논란 속에 대중적인 음악 시장으로 진입하는 사례도 나타나고 있다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "올해 초 애플 뮤직은 빌보드에 매달 제출되는 음악의 3분의 1 이상이 완전히 AI로 생성된 곡이라고 밝혔다.",
+        "rich_text": [
+          {
+            "text": "올해 초 애플 뮤직은 빌보드에 매달 제출되는 음악의 3분의 1 이상이 완전히 AI로 생성된 곡이라고 밝혔다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "중동의 음악 스트리밍 플랫폼 앙가미(Anghami)는 WIRED Middle East에 AI 음악 제출량이 2023년 이후 두 배로 증가했으며, 매달 평균 약 600만 곡이 접수되고 있다고 전했다. 디저(Deezer) 역시 6월 기준 완전히 AI로 생성된 음악이 하루 평균 9만 곡 업로드되고 있다고 발표했다.",
+        "rich_text": [
+          {
+            "text": "중동의 음악 스트리밍 플랫폼 앙가미(Anghami)는 WIRED Middle East에 AI 음악 제출량이 2023년 이후 두 배로 증가했으며, 매달 평균 약 600만 곡이 접수되고 있다고 전했다. 디저(Deezer) 역시 6월 기준 완전히 AI로 생성된 음악이 하루 평균 9만 곡 업로드되고 있다고 발표했다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "하지만 이제 업계의 과제는 단순히 AI 음악을 차단하는 데 그치지 않는지도 모른다. 어떤 형태의 AI 음악에 플랫폼의 자리를 내어줄 것인지 결정하는 일이 더 중요해지고 있다.",
+        "rich_text": [
+          {
+            "text": "하지만 이제 업계의 과제는 단순히 AI 음악을 차단하는 데 그치지 않는지도 모른다. 어떤 형태의 AI 음악에 플랫폼의 자리를 내어줄 것인지 결정하는 일이 더 중요해지고 있다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "현재 사운드클라우드는 10곳이 넘는 승인된 AI 파트너와 협력하고 있다. ElevenMusic과의 계약에 따라 Pro 구독자는 ElevenMusic Pro를 3개월간 무료로 이용할 수 있으며, 이를 통해 매달 최대 1,000곡을 제작할 수 있다. 이렇게 만들어져 공개된 음원에는 ElevenMusic을 제작 출처로 명시하는 표시가 붙는다.",
+        "rich_text": [
+          {
+            "text": "현재 사운드클라우드는 10곳이 넘는 승인된 AI 파트너와 협력하고 있다. ElevenMusic과의 계약에 따라 Pro 구독자는 ElevenMusic Pro를 3개월간 무료로 이용할 수 있으며, 이를 통해 매달 최대 1,000곡을 제작할 수 있다. 이렇게 만들어져 공개된 음원에는 ElevenMusic을 제작 출처로 명시하는 표시가 붙는다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "그렇다면 스트리밍 플랫폼들이 자사 카탈로그에 유입되는 AI 음악의 양을 우려하고 있다면, 정작 스스로는 얼마나 더 많은 AI 음악의 유입을 장려할 준비가 되어 있을까?",
+        "rich_text": [
+          {
+            "text": "그렇다면 스트리밍 플랫폼들이 자사 카탈로그에 유입되는 AI 음악의 양을 우려하고 있다면, 정작 스스로는 얼마나 더 많은 AI 음악의 유입을 장려할 준비가 되어 있을까?",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "heading_2",
+        "text": "누가 출처를 증명해야 하는가",
+        "rich_text": [
+          {
+            "text": "누가 출처를 증명해야 하는가",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "업계는 인간의 창작성이 여전히 중심에 있다고 거듭 강조한다. 하지만 책임 소재에 관한 질문은 점점 더 외면하기 어려워지고 있다.",
+        "rich_text": [
+          {
+            "text": "업계는 인간의 창작성이 여전히 중심에 있다고 거듭 강조한다. 하지만 책임 소재에 관한 질문은 점점 더 외면하기 어려워지고 있다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "합성 음악이 어디서 비롯되었는지 밝히는 책임의 상당 부분이 정작 음악을 업로드하고 유통하는 당사자들에게 돌아가고 있기 때문이다.",
+        "rich_text": [
+          {
+            "text": "합성 음악이 어디서 비롯되었는지 밝히는 책임의 상당 부분이 정작 음악을 업로드하고 유통하는 당사자들에게 돌아가고 있기 때문이다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "현재까지 AI 음악을 대상으로 가장 직접적인 영향을 미치고 있는 것은 표시 제도다.",
+        "rich_text": [
+          {
+            "text": "현재까지 AI 음악을 대상으로 가장 직접적인 영향을 미치고 있는 것은 표시 제도다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "스포티파이의 AI 크레딧(AI Credits)은 아티스트가 어떤 역할이나 악기가 AI로 만들어졌는지 직접 표시할 수 있도록 한다. 해당 정보는 청취자에게도 공개된다. 스포티파이는 아티스트가 AI 사용 사실을 공개했는지 청취자가 더 빠르고 쉽게 확인할 수 있는 방법도 추가로 개발하고 있다고 밝혔다.",
+        "rich_text": [
+          {
+            "text": "스포티파이의 AI 크레딧(AI Credits)은 아티스트가 어떤 역할이나 악기가 AI로 만들어졌는지 직접 표시할 수 있도록 한다. 해당 정보는 청취자에게도 공개된다. 스포티파이는 아티스트가 AI 사용 사실을 공개했는지 청취자가 더 빠르고 쉽게 확인할 수 있는 방법도 추가로 개발하고 있다고 밝혔다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "또한 스포티파이는 자체적으로 AI가 생성한 것으로 판단한 아티스트의 프로필에 AI 페르소나(AI Persona) 배지를 부여하는 기능도 도입했다.",
+        "rich_text": [
+          {
+            "text": "또한 스포티파이는 자체적으로 AI가 생성한 것으로 판단한 아티스트의 프로필에 AI 페르소나(AI Persona) 배지를 부여하는 기능도 도입했다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "올해 초 애플은 음반사와 유통사가 음악을 전달할 때 사용하는 메타데이터 규격에 AI 투명성 태그(AI Transparency Tags)를 추가했다. 올해 말부터는 이 표시가 'AI로 제작됨(Made With AI)'이라는 문구로 대중에게 공개될 예정이다.",
+        "rich_text": [
+          {
+            "text": "올해 초 애플은 음반사와 유통사가 음악을 전달할 때 사용하는 메타데이터 규격에 AI 투명성 태그(AI Transparency Tags)를 추가했다. 올해 말부터는 이 표시가 'AI로 제작됨(Made With AI)'이라는 문구로 대중에게 공개될 예정이다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "주목할 점은 해당 표시를 음악을 전달하는 음반사나 유통사가 직접 선언한다는 것이다. 현재까지 애플은 자체적인 검증 절차를 별도로 운영하지 않고 있다.",
+        "rich_text": [
+          {
+            "text": "주목할 점은 해당 표시를 음악을 전달하는 음반사나 유통사가 직접 선언한다는 것이다. 현재까지 애플은 자체적인 검증 절차를 별도로 운영하지 않고 있다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "다시 말해, 이 시스템은 상당 부분 당사자의 정직성에 의존한다. 여기서 투명성과 신뢰의 차이가 중요한 문제로 떠오른다.",
+        "rich_text": [
+          {
+            "text": "다시 말해, 이 시스템은 상당 부분 당사자의 정직성에 의존한다. 여기서 투명성과 신뢰의 차이가 중요한 문제로 떠오른다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "앙가미는 아직 청취자에게 공개되는 AI 표시 제도를 도입하지 않았다. 다만 이를 꺼리는 것이 아니라 신중하게 접근하기 위한 결정이라고 설명한다.",
+        "rich_text": [
+          {
+            "text": "앙가미는 아직 청취자에게 공개되는 AI 표시 제도를 도입하지 않았다. 다만 이를 꺼리는 것이 아니라 신중하게 접근하기 위한 결정이라고 설명한다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "앙가미의 최고운영책임자(COO) Mohammed Al Ogaily는 다음과 같이 말했다.",
+        "rich_text": [
+          {
+            "text": "앙가미의 최고운영책임자(COO) Mohammed Al Ogaily는 다음과 같이 말했다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "\"실제 아티스트를 잘못 식별하는 시스템을 서둘러 내놓기보다는, 제대로 된 시스템을 만드는 데 시간을 들이는 편이 낫습니다.\"",
+        "rich_text": [
+          {
+            "text": "\"실제 아티스트를 잘못 식별하는 시스템을 서둘러 내놓기보다는, 제대로 된 시스템을 만드는 데 시간을 들이는 편이 낫습니다.\"",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "앙가미는 2017년부터 인증 아티스트 프로필을 운영해 왔다. Al Ogaily는 이러한 인증 배지가 사용자들이 실제 아티스트를 식별하고, 가짜 음원이 해당 아티스트의 프로필에 등록되는 일을 방지하는 데 도움이 된다고 설명했다.",
+        "rich_text": [
+          {
+            "text": "앙가미는 2017년부터 인증 아티스트 프로필을 운영해 왔다. Al Ogaily는 이러한 인증 배지가 사용자들이 실제 아티스트를 식별하고, 가짜 음원이 해당 아티스트의 프로필에 등록되는 일을 방지하는 데 도움이 된다고 설명했다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "그렇다면 음악 산업에서 AI가 책임감 있게 활용되는 환경이 만들어진다고 해도, 정작 그 수익은 누가 가져가게 될까?",
+        "rich_text": [
+          {
+            "text": "그렇다면 음악 산업에서 AI가 책임감 있게 활용되는 환경이 만들어진다고 해도, 정작 그 수익은 누가 가져가게 될까?",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "현재 음악 산업의 입장은 여전히 아슬아슬한 균형 위에 놓여 있다.",
+        "rich_text": [
+          {
+            "text": "현재 음악 산업의 입장은 여전히 아슬아슬한 균형 위에 놓여 있다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      }
+    ],
+    "lang": "ko",
+    "createdTime": "2026-12-21T10:32:00.000Z",
+    "description": "스트리밍 플랫폼들은 AI로부터 인간의 창작 활동을 보호하겠다고 약속하고 있다. 하지만 일부 플랫폼이 자체적인 AI 음악 제작 도구 개발에 나서면서 업계의 입장은 점점 복잡해지고 있다."
+  },
+  {
     "notionId": "43d1e4c7-f4a9-80c2-86b3-cb84c6c78d37",
     "slug": "how-prices-change-with-user-sophistication-in-ai",
     "title": "AI 사용자의 숙련도에 따라 가격 정책은 어떻게 달라지는가?",
