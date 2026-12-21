@@ -1,5 +1,1134 @@
 [
   {
+    "notionId": "43d1e4c7-f4a9-80c2-86b3-cb84c6c78d37",
+    "slug": "how-prices-change-with-user-sophistication-in-ai",
+    "title": "AI 사용자의 숙련도에 따라 가격 정책은 어떻게 달라지는가?",
+    "category": "Tech",
+    "date": "2026-12-07",
+    "sortDate": "2026-12-21",
+    "from": "Tomasz Tunguz ",
+    "source": "How Prices Change with User Sophistication in AI",
+    "url": "https://tomtunguz.com/how-prices-change-with-user-sophistication-in-ai/",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "AI 소프트웨어는 크게 두 가지 방식으로 사용된다. 간단한 질문과 답변을 주고받는 단계에서는 매년 5~10배씩 낮아지는 토큰 가격 덕분에 정액제의 수익성이 유지된다. 반면 자율적으로 작업하는 에이전트는 최대 1,000배 더 많은 토큰을 소비하며, AI 제품의 평균 매출총이익률을 45% 수준으로 끌어내린다.",
+        "rich_text": [
+          {
+            "text": "AI 소프트웨어는 크게 두 가지 방식으로 사용된다. 간단한 질문과 답변을 주고받는 단계에서는 매년 5~10배씩 낮아지는 토큰 가격 덕분에 정액제의 수익성이 유지된다. 반면 자율적으로 작업하는 에이전트는 최대 1,000배 더 많은 토큰을 소비하며, AI 제품의 평균 매출총이익률을 45% 수준으로 끌어내린다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "기업은 이 문제에 대응하기 위해 네 가지 가격 전략을 선택할 수 있다. 비용을 직접 감수하거나, 고객에게 전가하거나, 사용량을 제한하거나, 자체적인 하네스(Harness)를 구축해 비용을 낮추는 것이다.",
+        "rich_text": [
+          {
+            "text": "기업은 이 문제에 대응하기 위해 네 가지 가격 전략을 선택할 수 있다. 비용을 직접 감수하거나, 고객에게 전가하거나, 사용량을 제한하거나, 자체적인 하네스(Harness)를 구축해 비용을 낮추는 것이다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "추론 비용은 매년 5~10배씩 낮아지고 있다. 하지만 에이전트형 소프트웨어가 요구하는 토큰 사용량은 오히려 1,000배까지 증가한다.¹ ²",
+        "rich_text": [
+          {
+            "text": "추론 비용은 매년 5~10배씩 낮아지고 있다. 하지만 에이전트형 소프트웨어가 요구하는 토큰 사용량은 오히려 1,000배까지 증가한다.¹ ²",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "소프트웨어 구매자들은 AI를 크게 두 가지 방식으로 활용한다. 간단한 질문과 답변, 그리고 자율적으로 작업을 수행하는 에이전트다.",
+        "rich_text": [
+          {
+            "text": "소프트웨어 구매자들은 AI를 크게 두 가지 방식으로 활용한다. 간단한 질문과 답변, 그리고 자율적으로 작업을 수행하는 에이전트다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "질문과 답변(Q&A)은 단순하고 직관적이며 비용도 저렴하다.",
+        "rich_text": [
+          {
+            "text": "질문과 답변(Q&A)은 단순하고 직관적이며 비용도 저렴하다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "문제는 에이전트형 사용이 시작되면서 기존의 매출총이익 구조가 무너진다는 점이다. 에이전트는 스스로 계획을 세우고, 다른 에이전트를 호출하며, 수십에서 수백 개에 이르는 AI와 동시에 대화를 주고받는다.²",
+        "rich_text": [
+          {
+            "text": "문제는 에이전트형 사용이 시작되면서 기존의 매출총이익 구조가 무너진다는 점이다. 에이전트는 스스로 계획을 세우고, 다른 에이전트를 호출하며, 수십에서 수백 개에 이르는 AI와 동시에 대화를 주고받는다.²",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "토큰 가격은 빠르게 하락하고 있지만, 에이전트가 반복적으로 작업을 수행하며 발생시키는 비용은 그보다 빠르게 증가한다.",
+        "rich_text": [
+          {
+            "text": "토큰 가격은 빠르게 하락하고 있지만, 에이전트가 반복적으로 작업을 수행하며 발생시키는 비용은 그보다 빠르게 증가한다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "따라서 고객의 AI 활용 방식이 에이전트 중심으로 진화한 모든 소프트웨어 기업은 중요한 전략적 선택에 직면한다. 선택지는 네 가지다.",
+        "rich_text": [
+          {
+            "text": "따라서 고객의 AI 활용 방식이 에이전트 중심으로 진화한 모든 소프트웨어 기업은 중요한 전략적 선택에 직면한다. 선택지는 네 가지다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "heading_2",
+        "text": "01. 손실을 감수한다",
+        "rich_text": [
+          {
+            "text": "01. 손실을 감수한다",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "가격은 그대로 유지하면서 시장 점유율을 확보하기 위해 비용을 감수하는 방식이다.",
+        "rich_text": [
+          {
+            "text": "가격은 그대로 유지하면서 시장 점유율을 확보하기 위해 비용을 감수하는 방식이다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Claude Code와 같은 코딩 에이전트는 개인 사용자가 요금제의 한도까지 사용하더라도 실제 비용의 20~25배를 보조해 주는 구조를 취한다. 헤비 유저가 이후 팀 단위의 엔터프라이즈 계약으로 전환할 것이라는 기대에 기반한 전략이다.",
+        "rich_text": [
+          {
+            "text": "Claude Code와 같은 코딩 에이전트는 개인 사용자가 요금제의 한도까지 사용하더라도 실제 비용의 20~25배를 보조해 주는 구조를 취한다. 헤비 유저가 이후 팀 단위의 엔터프라이즈 계약으로 전환할 것이라는 기대에 기반한 전략이다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Anthropic은 엔터프라이즈 및 API 매출 비중과 상대적으로 사용량이 적은 개인 고객층을 바탕으로, 현재 전체 매출총이익률을 80% 이상으로 유지하고 있다.³",
+        "rich_text": [
+          {
+            "text": "Anthropic은 엔터프라이즈 및 API 매출 비중과 상대적으로 사용량이 적은 개인 고객층을 바탕으로, 현재 전체 매출총이익률을 80% 이상으로 유지하고 있다.³",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "이러한 모델은 충분히 작동할 수 있다.",
+        "rich_text": [
+          {
+            "text": "이러한 모델은 충분히 작동할 수 있다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "heading_2",
+        "text": "02. 비용을 고객에게 전가한다",
+        "rich_text": [
+          {
+            "text": "02. 비용을 고객에게 전가한다",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "사용량이나 완료된 작업을 기준으로 고객에게 과금하는 방식이다.",
+        "rich_text": [
+          {
+            "text": "사용량이나 완료된 작업을 기준으로 고객에게 과금하는 방식이다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Replit은 작업에 투입된 노력과 복잡도를 기준으로 비용을 청구하고, 고객 지원 솔루션 Sierra는 처리된 티켓 수를 기준으로 과금한다.⁴ ⁵",
+        "rich_text": [
+          {
+            "text": "Replit은 작업에 투입된 노력과 복잡도를 기준으로 비용을 청구하고, 고객 지원 솔루션 Sierra는 처리된 티켓 수를 기준으로 과금한다.⁴ ⁵",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "자율형 에이전트가 도입된 이후 Replit의 매출총이익률은 36%에서 마이너스 14%까지 하락했다. 이에 따라 작업 난이도와 소요 비용에 기반한 과금 모델로 전환했다.⁴",
+        "rich_text": [
+          {
+            "text": "자율형 에이전트가 도입된 이후 Replit의 매출총이익률은 36%에서 마이너스 14%까지 하락했다. 이에 따라 작업 난이도와 소요 비용에 기반한 과금 모델로 전환했다.⁴",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "티켓당 과금 모델 역시 실제 운영 비용이 기존의 인력 기반 고객 지원 비용보다 낮게 유지되는 동안에는 효과적이다.",
+        "rich_text": [
+          {
+            "text": "티켓당 과금 모델 역시 실제 운영 비용이 기존의 인력 기반 고객 지원 비용보다 낮게 유지되는 동안에는 효과적이다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "다만 Sierra도 복잡한 티켓 하나를 해결하는 데 드는 토큰 비용이 고객에게 청구하는 해결 비용을 초과하면 손실을 입는다.⁵",
+        "rich_text": [
+          {
+            "text": "다만 Sierra도 복잡한 티켓 하나를 해결하는 데 드는 토큰 비용이 고객에게 청구하는 해결 비용을 초과하면 손실을 입는다.⁵",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "heading_2",
+        "text": "03. 사용량에 제한을 둔다",
+        "rich_text": [
+          {
+            "text": "03. 사용량에 제한을 둔다",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "사용자가 사용할 수 있는 AI의 양을 제한하는 방식이다.",
+        "rich_text": [
+          {
+            "text": "사용자가 사용할 수 있는 AI의 양을 제한하는 방식이다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "이 전략은 매출총이익률을 유지하고 토큰 사용량이 통제 불가능한 수준으로 증가하는 것을 막아준다.",
+        "rich_text": [
+          {
+            "text": "이 전략은 매출총이익률을 유지하고 토큰 사용량이 통제 불가능한 수준으로 증가하는 것을 막아준다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "하지만 한계도 분명하다. 고객사가 제품을 더 많이 활용하면서 발생할 수 있는 추가 매출을 제한하게 되고, 사용자는 제품이 제공하는 가치를 상대적으로 낮게 평가할 수 있다.",
+        "rich_text": [
+          {
+            "text": "하지만 한계도 분명하다. 고객사가 제품을 더 많이 활용하면서 발생할 수 있는 추가 매출을 제한하게 되고, 사용자는 제품이 제공하는 가치를 상대적으로 낮게 평가할 수 있다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "heading_2",
+        "text": "04. 하네스를 구축해 비용을 낮춘다",
+        "rich_text": [
+          {
+            "text": "04. 하네스를 구축해 비용을 낮춘다",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "더 작은 모델이나 파인튜닝된 모델을 코드, 라우팅, 캐시 등의 기술로 감싸 사용하는 방식이다. 이를 통해 토큰 사용 비용을 정액제 요금 안에서 통제할 수 있다.⁶",
+        "rich_text": [
+          {
+            "text": "더 작은 모델이나 파인튜닝된 모델을 코드, 라우팅, 캐시 등의 기술로 감싸 사용하는 방식이다. 이를 통해 토큰 사용 비용을 정액제 요금 안에서 통제할 수 있다.⁶",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "법률 AI 기업 Harvey는 토큰 사용량이 20배 증가하면서 매출총이익률이 50%에서 마이너스 50%로 급락했다.",
+        "rich_text": [
+          {
+            "text": "법률 AI 기업 Harvey는 토큰 사용량이 20배 증가하면서 매출총이익률이 50%에서 마이너스 50%로 급락했다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "이후 모델 라우팅, 캐싱, 작업 단계 축소, 자체 오픈 모델 도입, AI 모델 제공사의 가격 인하 등을 통해 9월에는 다시 흑자 구조로 돌아섰다.⁷ ⁸",
+        "rich_text": [
+          {
+            "text": "이후 모델 라우팅, 캐싱, 작업 단계 축소, 자체 오픈 모델 도입, AI 모델 제공사의 가격 인하 등을 통해 9월에는 다시 흑자 구조로 돌아섰다.⁷ ⁸",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "이 방식은 기존의 정액제 가격 정책을 유지할 수 있다는 장점이 있다. 다만 저렴한 모델을 사용하면서도 일정한 성능을 유지하려면 상당한 엔지니어링 역량과 도메인별 검증이 필요하다.",
+        "rich_text": [
+          {
+            "text": "이 방식은 기존의 정액제 가격 정책을 유지할 수 있다는 장점이 있다. 다만 저렴한 모델을 사용하면서도 일정한 성능을 유지하려면 상당한 엔지니어링 역량과 도메인별 검증이 필요하다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "heading_2",
+        "text": "기업들은 하나의 전략만 선택하지 않는다",
+        "rich_text": [
+          {
+            "text": "기업들은 하나의 전략만 선택하지 않는다",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "실제로 많은 기업은 위 전략들을 혼합해서 사용한다. 네 가지 방식은 서로 배타적인 선택지가 아니다.",
+        "rich_text": [
+          {
+            "text": "실제로 많은 기업은 위 전략들을 혼합해서 사용한다. 네 가지 방식은 서로 배타적인 선택지가 아니다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Anthropic은 무료 요금제의 비용을 보조하는 동시에 Claude Code를 일종의 하네스로 활용해 비용을 최적화하고, 엔터프라이즈 고객에게는 높은 마진으로 과금한다.",
+        "rich_text": [
+          {
+            "text": "Anthropic은 무료 요금제의 비용을 보조하는 동시에 Claude Code를 일종의 하네스로 활용해 비용을 최적화하고, 엔터프라이즈 고객에게는 높은 마진으로 과금한다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "다른 산업에서는 AI를 기존 핵심 제품에 포함시키기도 한다.",
+        "rich_text": [
+          {
+            "text": "다른 산업에서는 AI를 기존 핵심 제품에 포함시키기도 한다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "예를 들어 Square는 별도의 추가 비용 없이 Square AI를 제공한다. 가벼운 질문과 답변 수준의 사용은 기존 결제 서비스의 수수료 수익으로 충분히 감당할 수 있기 때문이다.⁹",
+        "rich_text": [
+          {
+            "text": "예를 들어 Square는 별도의 추가 비용 없이 Square AI를 제공한다. 가벼운 질문과 답변 수준의 사용은 기존 결제 서비스의 수수료 수익으로 충분히 감당할 수 있기 때문이다.⁹",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "heading_2",
+        "text": "어떤 전략이든 비즈니스 모델에 따라 달라진다",
+        "rich_text": [
+          {
+            "text": "어떤 전략이든 비즈니스 모델에 따라 달라진다",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "비용을 감수하는 전략은 투자자들이 지속적으로 자금을 공급하거나, 엔터프라이즈 고객으로의 전환이 헤비 유저로 인한 손실을 상쇄할 수 있을 때만 유효하다.",
+        "rich_text": [
+          {
+            "text": "비용을 감수하는 전략은 투자자들이 지속적으로 자금을 공급하거나, 엔터프라이즈 고객으로의 전환이 헤비 유저로 인한 손실을 상쇄할 수 있을 때만 유효하다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "고객에게 사용량 기반으로 과금하는 방식은 인프라나 고객 지원처럼 이미 시장에서 사용량 또는 성과에 따라 비용을 지불하는 문화가 형성된 산업에 적합하다.",
+        "rich_text": [
+          {
+            "text": "고객에게 사용량 기반으로 과금하는 방식은 인프라나 고객 지원처럼 이미 시장에서 사용량 또는 성과에 따라 비용을 지불하는 문화가 형성된 산업에 적합하다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "사용량 제한은 제약을 느낀 고객이 더 높은 가격의 엔터프라이즈 요금제로 업그레이드할 때 효과적이다. Claude Code가 대표적인 사례다.¹⁰",
+        "rich_text": [
+          {
+            "text": "사용량 제한은 제약을 느낀 고객이 더 높은 가격의 엔터프라이즈 요금제로 업그레이드할 때 효과적이다. Claude Code가 대표적인 사례다.¹⁰",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "하네스는 동일한 작업 흐름이 충분히 반복되어, 모델을 둘러싼 별도의 소프트웨어를 구축할 가치가 있을 때 필요하다.",
+        "rich_text": [
+          {
+            "text": "하네스는 동일한 작업 흐름이 충분히 반복되어, 모델을 둘러싼 별도의 소프트웨어를 구축할 가치가 있을 때 필요하다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "추론 비용은 분기마다 낮아지고 있다. 하지만 에이전트가 사용하는 비용은 언제나 그 가격 인하 폭을 앞질러 간다.",
+        "rich_text": [
+          {
+            "text": "추론 비용은 분기마다 낮아지고 있다. 하지만 에이전트가 사용하는 비용은 언제나 그 가격 인하 폭을 앞질러 간다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "결국 고객의 사용 단계에 맞춰 가격 정책과 하네스 전략을 설계하는 기업이 사용자를 불편하게 만들지 않으면서도 수익성을 확보할 수 있다.",
+        "rich_text": [
+          {
+            "text": "결국 고객의 사용 단계에 맞춰 가격 정책과 하네스 전략을 설계하는 기업이 사용자를 불편하게 만들지 않으면서도 수익성을 확보할 수 있다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "divider"
+      },
+      {
+        "type": "paragraph",
+        "text": "출처 및 참고 자료",
+        "rich_text": [
+          {
+            "text": "출처 및 참고 자료",
+            "href": "",
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "numbered_list_item",
+        "text": "The Most Important Market in AI is the Middle · Epoch AI의 추론 비용 분석. 2023~2026년 일정한 성능 기준의 추론 비용은 분기마다 47% 하락했다.",
+        "rich_text": [
+          {
+            "text": "The Most Important Market in AI is the Middle · Epoch AI의 추론 비용 분석. 2023~2026년 일정한 성능 기준의 추론 비용은 분기마다 47% 하락했다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "numbered_list_item",
+        "text": "Joel Seignior, The Price Fell. The Bill Didn’t., October 2026. 에이전트의 토큰 소비량이 일반적인 사용보다 약 1,000배 많으며, 실행에 따라 최대 30배의 편차가 발생한다는 분석.",
+        "rich_text": [
+          {
+            "text": "Joel Seignior, ",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          },
+          {
+            "text": "The Price Fell. The Bill Didn’t.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": true,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          },
+          {
+            "text": ", October 2026. 에이전트의 토큰 소비량이 일반적인 사용보다 약 1,000배 많으며, 실행에 따라 최대 30배의 편차가 발생한다는 분석.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "numbered_list_item",
+        "text": "SemiAnalysis 및 Anthropic의 2026년 상반기 재무 관련 자료.",
+        "rich_text": [
+          {
+            "text": "SemiAnalysis 및 Anthropic의 2026년 상반기 재무 관련 자료.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "numbered_list_item",
+        "text": "Sacra, Replit revenue, valuation & funding. Replit의 매출총이익률 변화와 작업 기반 과금 모델 전환.",
+        "rich_text": [
+          {
+            "text": "Sacra, ",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          },
+          {
+            "text": "Replit revenue, valuation & funding",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": true,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          },
+          {
+            "text": ". Replit의 매출총이익률 변화와 작업 기반 과금 모델 전환.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "numbered_list_item",
+        "text": "Sierra의 고객 지원 성과 기반 과금 구조.",
+        "rich_text": [
+          {
+            "text": "Sierra의 고객 지원 성과 기반 과금 구조.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "numbered_list_item",
+        "text": "The Harness Margin Opportunity. UC Berkeley 연구에 따르면 적절한 하네스는 품질 저하 없이 작업 비용을 71% 절감할 수 있다.",
+        "rich_text": [
+          {
+            "text": "The Harness Margin Opportunity. UC Berkeley 연구에 따르면 적절한 하네스는 품질 저하 없이 작업 비용을 71% 절감할 수 있다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "numbered_list_item",
+        "text": "Contrary Research, The Path Forward for Legal AI, October 2026.",
+        "rich_text": [
+          {
+            "text": "Contrary Research, ",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          },
+          {
+            "text": "The Path Forward for Legal AI",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": true,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          },
+          {
+            "text": ", October 2026.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "numbered_list_item",
+        "text": "The Most Important Market in AI is the Middle. 2026년 9월 Anthropic과 OpenAI의 가격 인하 및 오픈 웨이트 모델의 가격 경쟁력 분석.",
+        "rich_text": [
+          {
+            "text": "The Most Important Market in AI is the Middle. 2026년 9월 Anthropic과 OpenAI의 가격 인하 및 오픈 웨이트 모델의 가격 경쟁력 분석.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "numbered_list_item",
+        "text": "Square, Introducing Square AI, February 10, 2026.",
+        "rich_text": [
+          {
+            "text": "Square, ",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          },
+          {
+            "text": "Introducing Square AI",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": true,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          },
+          {
+            "text": ", February 10, 2026.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "numbered_list_item",
+        "text": "Anthropic, Plans & Pricing. Claude의 개인 및 기업 요금제 구조.",
+        "rich_text": [
+          {
+            "text": "Anthropic, ",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          },
+          {
+            "text": "Plans & Pricing",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": true,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          },
+          {
+            "text": ". Claude의 개인 및 기업 요금제 구조.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "함께 읽기",
+        "rich_text": [
+          {
+            "text": "함께 읽기",
+            "href": "",
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "bulleted_list_item",
+        "text": "No Shirt, No Shoes, No Service for Bots · November 13, 2026",
+        "rich_text": [
+          {
+            "text": "No Shirt, No Shoes, No Service for Bots · November 13, 2026",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "bulleted_list_item",
+        "text": "Who Captures the Most Margin in AI? · November 11, 2026",
+        "rich_text": [
+          {
+            "text": "Who Captures the Most Margin in AI? · November 11, 2026",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "bulleted_list_item",
+        "text": "How to Build Your Own Local Agent · December 4, 2026",
+        "rich_text": [
+          {
+            "text": "How to Build Your Own Local Agent · December 4, 2026",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      }
+    ],
+    "lang": "ko",
+    "createdTime": "2026-12-21T10:16:00.000Z",
+    "description": "AI 소프트웨어는 크게 두 가지 방식으로 사용된다. 간단한 질문과 답변을 주고받는 단계에서는 매년 5~10배씩 낮아지는 토큰 가격 덕분에 정액제의 수익성이 유지된다."
+  },
+  {
     "notionId": "4381e4c7-f4a9-8068-aef6-cc97aabc674b",
     "slug": "steve-jobs-the-next-insanely-great-thing",
     "title": "스티브 잡스: 다음에 올 미치도록 멋진 것",
