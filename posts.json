@@ -1,5 +1,309 @@
 [
   {
+    "notionId": "43e1e4c7-f4a9-8066-94c8-f518046b7b66",
+    "slug": "why-were-building-muse",
+    "title": "우리가 Muse를 만드는 이유",
+    "category": "Tech",
+    "date": "2026-09-26",
+    "sortDate": "2026-12-22",
+    "from": "Alexandr Wang Blog",
+    "source": "Why We're Building Muse",
+    "url": "https://alexw.substack.com/p/why-were-building-muse",
+    "body": [
+      {
+        "type": "heading_1",
+        "text": "꿈꾸는 사람들을 위하여",
+        "rich_text": [
+          {
+            "text": "꿈꾸는 사람들을 위하여",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": true,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "대부분의 사람들은 자신이 무엇을 원하는지 말하지 않는다. 원하지 않기 때문이 아니다. 우리는 끊임없이, 그리고 간절하게 무언가를 원한다. 잠들기 직전이나 퇴근길 차 안에서 멍하니 공상에 잠길 때면 그런 마음이 찾아온다.",
+        "rich_text": [
+          {
+            "text": "대부분의 사람들은 자신이 무엇을 원하는지 말하지 않는다. 원하지 않기 때문이 아니다. 우리는 끊임없이, 그리고 간절하게 무언가를 원한다. 잠들기 직전이나 퇴근길 차 안에서 멍하니 공상에 잠길 때면 그런 마음이 찾아온다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "가족과 더 많은 시간을 보내고 싶고, 사회적 불안을 극복하고 싶고, 더 건강한 음식을 먹고 싶다. 빵집을 열거나 앱을 만들고 싶기도 하고, 정신없이 바쁜 일상 속에서 잠시나마 평온한 순간을 더 누리고 싶기도 하다.",
+        "rich_text": [
+          {
+            "text": "가족과 더 많은 시간을 보내고 싶고, 사회적 불안을 극복하고 싶고, 더 건강한 음식을 먹고 싶다. 빵집을 열거나 앱을 만들고 싶기도 하고, 정신없이 바쁜 일상 속에서 잠시나마 평온한 순간을 더 누리고 싶기도 하다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "하지만 우리는 그런 꿈을 입 밖으로 꺼낼 기회조차 좀처럼 얻지 못한다. 그리고 그 꿈이 실제로 이루어지는 일은 더욱 드물다.",
+        "rich_text": [
+          {
+            "text": "하지만 우리는 그런 꿈을 입 밖으로 꺼낼 기회조차 좀처럼 얻지 못한다. 그리고 그 꿈이 실제로 이루어지는 일은 더욱 드물다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "자신의 꿈을 말로 표현할 수 없다면, 그것을 실현하기도 어렵다. 세상은 온갖 서류와 문지기, 일정과 장애물로 가득한 미로와 같다. 대부분의 꿈은 소리 내어 말해보기도 전에 수많은 사소한 장벽에 부딪혀 사라진다. 어디서부터 시작해야 할지 모르는 막막함 속에서, 끝내 걸지 못한 전화 한 통 속에서 그렇게 사라져 간다.",
+        "rich_text": [
+          {
+            "text": "자신의 꿈을 말로 표현할 수 없다면, 그것을 실현하기도 어렵다. 세상은 온갖 서류와 문지기, 일정과 장애물로 가득한 미로와 같다. 대부분의 꿈은 소리 내어 말해보기도 전에 수많은 사소한 장벽에 부딪혀 사라진다. 어디서부터 시작해야 할지 모르는 막막함 속에서, 끝내 걸지 못한 전화 한 통 속에서 그렇게 사라져 간다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "실현되지 못한 모든 바람은 인간의 잠재력이 조용히 사라지는 비극이다.",
+        "rich_text": [
+          {
+            "text": "실현되지 못한 모든 바람은 인간의 잠재력이 조용히 사라지는 비극이다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "이제 지구상의 모든 사람이 자신의 마음 너머에 또 하나의 마음을 갖게 된다고 상상해 보자.",
+        "rich_text": [
+          {
+            "text": "이제 지구상의 모든 사람이 자신의 마음 너머에 또 하나의 마음을 갖게 된다고 상상해 보자.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "오직 당신이 원하는 것을 알아내고, 그것이 이루어지도록 돕는 일을 전담하는 총괄 매니저. \"내가 뭔가 더 할 수 있는 일이 있을 것 같은데\"라는 말끝 흐리는 한마디를 듣고, 그 안에 담긴 빈칸을 함께 채워주는 존재.",
+        "rich_text": [
+          {
+            "text": "오직 당신이 원하는 것을 알아내고, 그것이 이루어지도록 돕는 일을 전담하는 총괄 매니저. \"내가 뭔가 더 할 수 있는 일이 있을 것 같은데\"라는 말끝 흐리는 한마디를 듣고, 그 안에 담긴 빈칸을 함께 채워주는 존재.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "물론 병 속에 든 요정처럼 모든 소원을 들어주는 존재는 아닐지 모른다. 하지만 이렇게 말해줄 수 있는 존재다.",
+        "rich_text": [
+          {
+            "text": "물론 병 속에 든 요정처럼 모든 소원을 들어주는 존재는 아닐지 모른다. 하지만 이렇게 말해줄 수 있는 존재다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "\"이게 바로 당신이 평생 꿈꿔왔던 일이에요. 한번 해봅시다. 방법은 이렇습니다.\"",
+        "rich_text": [
+          {
+            "text": "\"이게 바로 당신이 평생 꿈꿔왔던 일이에요. 한번 해봅시다. 방법은 이렇습니다.\"",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "그리고 실제로 계획을 세운다. 이메일을 보내고, 전화를 걸고, 자금을 찾고, 일정을 관리한다. 앞길을 가로막는 장애물을 치우고, 가능한 모든 문제를 해결한다. 마침내 인간에게 남는 것이 오직 바라는 마음과 꿈꾸는 일뿐이 될 때까지.",
+        "rich_text": [
+          {
+            "text": "그리고 실제로 계획을 세운다. 이메일을 보내고, 전화를 걸고, 자금을 찾고, 일정을 관리한다. 앞길을 가로막는 장애물을 치우고, 가능한 모든 문제를 해결한다. 마침내 인간에게 남는 것이 오직 바라는 마음과 꿈꾸는 일뿐이 될 때까지.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "여기서 가장 흥미로운 점은, 사람들이 무엇을 원하게 될지 우리조차 알 수 없다는 것이다.",
+        "rich_text": [
+          {
+            "text": "여기서 가장 흥미로운 점은, 사람들이 무엇을 원하게 될지 우리조차 알 수 없다는 것이다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "지금까지 세상은 자신의 바람을 현실로 만드는 방법을 어떻게든 찾아낸 극소수의 열정적인 사람들에 의해 만들어져 왔다. 하지만 모든 사람의 주체성이 온전히 깨어난 세상을 우리는 아직 본 적이 없다.",
+        "rich_text": [
+          {
+            "text": "지금까지 세상은 자신의 바람을 현실로 만드는 방법을 어떻게든 찾아낸 극소수의 열정적인 사람들에 의해 만들어져 왔다. 하지만 모든 사람의 주체성이 온전히 깨어난 세상을 우리는 아직 본 적이 없다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "자신의 꿈을 적어 내려가는 것만으로도 그것을 실현하기 위한 첫걸음을 내디딜 수 있는 80억 명의 사람들.",
+        "rich_text": [
+          {
+            "text": "자신의 꿈을 적어 내려가는 것만으로도 그것을 실현하기 위한 첫걸음을 내디딜 수 있는 80억 명의 사람들.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "그래서 우리는 사람들이 자신이 원하는 세상을 직접 만들어갈 수 있도록 돕는 Muse를 만들었다.",
+        "rich_text": [
+          {
+            "text": "그래서 우리는 사람들이 자신이 원하는 세상을 직접 만들어갈 수 있도록 돕는 Muse를 만들었다.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "바라는 마음을 위하여. 꿈꾸는 일을 위하여. 그리고 우리 모두를 위하여.",
+        "rich_text": [
+          {
+            "text": "바라는 마음을 위하여. 꿈꾸는 일을 위하여. 그리고 우리 모두를 위하여.",
+            "href": "",
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            }
+          }
+        ]
+      }
+    ],
+    "lang": "ko",
+    "createdTime": "2026-12-22T09:18:00.000Z",
+    "description": "대부분의 사람들은 자신이 무엇을 원하는지 말하지 않는다. 원하지 않기 때문이 아니다."
+  },
+  {
     "notionId": "43d1e4c7-f4a9-80de-994c-cb746b2226aa",
     "slug": "spotify-is-deleting-ai-music-except-the-kind-it-can-sell",
     "title": "스포티파이는 AI 음악을 삭제한다. 자신들이 판매할 수 있는 음악은 예외다.",
